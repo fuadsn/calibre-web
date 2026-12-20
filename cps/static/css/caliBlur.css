@@ -2981,12 +2981,13 @@ body > div.container-fluid > div > div.col-sm-10 > div > div > div.col-sm-3.col-
     max-width: 200px;
 }
 
-#bookDetailsModal > .modal-dialog.modal-lg > .modal-content > .modal-body > div > div > div > div.col-sm-3.col-lg-3.col-5 > div.cover > img, body > div.container-fluid > div > div.col-sm-10 > div > div > div.col-sm-3.col-lg-3.col-5 > div.cover > img {
+.single .cover #detailcover:not(:fullscreen) {
+    display: block;
     margin: 0 auto;
     max-height: 300px;
-    max-width: 200px;
+    max-width: 100%;
     height: auto;
-    width: 100%
+    width: auto;
 }
 
 .book-meta > .bookinfo > .comments, .book-meta > .description {
@@ -7158,9 +7159,8 @@ body.edituser.admin > div.container-fluid > div.row > div.col-sm-10 > div.discov
         margin-top: 75px
     }
 
-    #bookDetailsModal > .modal-dialog.modal-lg > .modal-content > .modal-body > div > div > div > div.col-sm-3.col-lg-3.col-5 > div.cover > img, body > div.container-fluid > div > div.col-sm-10 > div > div > div.col-sm-3.col-lg-3.col-5 > div.cover > img {
-        width: 100px;
-        height: 150px
+    .single .cover #detailcover:not(:fullscreen) {
+        max-height: 150px;
     }
 
     body > div.container-fluid > div > div.col-sm-10 > div > div > div.col-sm-9.col-lg-9.book-meta {
