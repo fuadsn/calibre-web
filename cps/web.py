@@ -810,7 +810,8 @@ def render_archived_books(page, sort_param):
                                                                                 True,
                                                                                 True, config.config_read_column)
 
-    name = _('Archived Books') + ' (' + str(len(entries)) + ')'
+    total = pagination.total_count if pagination else len(entries)
+    name = _('Archived Books') + ' (' + str(total) + ')'
     page_name = "archived"
     return render_title_template('index.html', random=random, entries=entries, pagination=pagination,
                                  title=name, page=page_name, order=sort_param[1])
